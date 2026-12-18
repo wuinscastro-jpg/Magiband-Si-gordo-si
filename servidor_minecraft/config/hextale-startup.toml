@@ -1,0 +1,264 @@
+	#Runed hextech tools (level 1)
+	[hextechTools.level1]
+		#Mining speed (vanilla: iron 6, diamond 8, netherite 9).
+		# Default: 8.5
+		# Range: 1.0 ~ 100.0
+		miningSpeed = 8.5
+		#Attack damage every tool of this level adds (vanilla: diamond 3, netherite 4).
+		# Default: 3.0
+		# Range: 0.0 ~ 100.0
+		attackBonus = 3.0
+		#Uses before it breaks (vanilla: diamond 1561, netherite 2031).
+		# Default: 1600
+		# Range: 1 ~ 100000
+		durability = 1600
+		#The sword's own damage on top of the bonus; a sword hits for 1 + attackBonus + this (vanilla swords: 3).
+		# Default: 3.5
+		# Range: 0.0 ~ 100.0
+		swordDamage = 3.5
+
+	#Refined hextech tools (level 2)
+	[hextechTools.level2]
+		#Mining speed (vanilla: iron 6, diamond 8, netherite 9).
+		# Default: 11.0
+		# Range: 1.0 ~ 100.0
+		miningSpeed = 11.0
+		#Attack damage every tool of this level adds (vanilla: diamond 3, netherite 4).
+		# Default: 4.0
+		# Range: 0.0 ~ 100.0
+		attackBonus = 4.0
+		#Uses before it breaks (vanilla: diamond 1561, netherite 2031).
+		# Default: 2400
+		# Range: 1 ~ 100000
+		durability = 2400
+		#The sword's own damage on top of the bonus; a sword hits for 1 + attackBonus + this (vanilla swords: 3).
+		# Default: 4.0
+		# Range: 0.0 ~ 100.0
+		swordDamage = 4.0
+
+	#Radiant hextech tools (level 3)
+	[hextechTools.level3]
+		#Mining speed (vanilla: iron 6, diamond 8, netherite 9).
+		# Default: 14.0
+		# Range: 1.0 ~ 100.0
+		miningSpeed = 14.0
+		#Attack damage every tool of this level adds (vanilla: diamond 3, netherite 4).
+		# Default: 5.0
+		# Range: 0.0 ~ 100.0
+		attackBonus = 5.0
+		#Uses before it breaks (vanilla: diamond 1561, netherite 2031).
+		# Default: 3200
+		# Range: 1 ~ 100000
+		durability = 3200
+		#The sword's own damage on top of the bonus; a sword hits for 1 + attackBonus + this (vanilla swords: 3).
+		# Default: 4.5
+		# Range: 0.0 ~ 100.0
+		swordDamage = 4.5
+
+	#Riftforged tools (level 4)
+	[hextechTools.level4]
+		#Mining speed (vanilla: iron 6, diamond 8, netherite 9).
+		# Default: 20.0
+		# Range: 1.0 ~ 100.0
+		miningSpeed = 20.0
+		#Attack damage every tool of this level adds (vanilla: diamond 3, netherite 4).
+		# Default: 6.0
+		# Range: 0.0 ~ 100.0
+		attackBonus = 6.0
+		#Uses before it breaks (vanilla: diamond 1561, netherite 2031).
+		# Default: 6000
+		# Range: 1 ~ 100000
+		durability = 6000
+		#The sword's own damage on top of the bonus; a sword hits for 1 + attackBonus + this (vanilla swords: 3).
+		# Default: 7.0
+		# Range: 0.0 ~ 100.0
+		swordDamage = 7.0
+
+#Hexsteel tools (no runes)
+[hexsteelTools]
+	#Mining speed (vanilla: iron 6, diamond 8, netherite 9).
+	# Default: 8.5
+	# Range: 1.0 ~ 100.0
+	miningSpeed = 8.5
+	#Attack damage every tool of this level adds (vanilla: diamond 3, netherite 4).
+	# Default: 3.5
+	# Range: 0.0 ~ 100.0
+	attackBonus = 3.5
+	#Uses before it breaks (vanilla: diamond 1561, netherite 2031).
+	# Default: 2000
+	# Range: 1 ~ 100000
+	durability = 2000
+	#The sword's own damage on top of the bonus; a sword hits for 1 + attackBonus + this (vanilla swords: 3).
+	# Default: 3.0
+	# Range: 0.0 ~ 100.0
+	swordDamage = 3.0
+
+	#Bulwark armour (level 1)
+	[bulwark.level1]
+		#Armour points of the boots.
+		# Default: 3
+		# Range: 0 ~ 30
+		boots = 3
+		#Armour points of the leggings.
+		# Default: 6
+		# Range: 0 ~ 30
+		leggings = 6
+		#Armour points of the chestplate.
+		# Default: 7
+		# Range: 0 ~ 30
+		chestplate = 7
+		#Armour points of the helmet.
+		# Default: 2
+		# Range: 0 ~ 30
+		helmet = 2
+		#Armour toughness of each piece (vanilla: diamond 2, netherite 3).
+		# Default: 1.0
+		# Range: 0.0 ~ 20.0
+		toughness = 1.0
+		#Knockback resistance of each piece, 0-1 (vanilla netherite 0.1).
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Durability multiplier (vanilla: diamond 33, netherite 37).
+		# Default: 25
+		# Range: 1 ~ 1000
+		durability = 25
+
+	#Bulwark armour (level 2)
+	[bulwark.level2]
+		#Armour points of the boots.
+		# Default: 3
+		# Range: 0 ~ 30
+		boots = 3
+		#Armour points of the leggings.
+		# Default: 6
+		# Range: 0 ~ 30
+		leggings = 6
+		#Armour points of the chestplate.
+		# Default: 8
+		# Range: 0 ~ 30
+		chestplate = 8
+		#Armour points of the helmet.
+		# Default: 3
+		# Range: 0 ~ 30
+		helmet = 3
+		#Armour toughness of each piece (vanilla: diamond 2, netherite 3).
+		# Default: 3.0
+		# Range: 0.0 ~ 20.0
+		toughness = 3.0
+		#Knockback resistance of each piece, 0-1 (vanilla netherite 0.1).
+		# Default: 0.1
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.1
+		#Durability multiplier (vanilla: diamond 33, netherite 37).
+		# Default: 37
+		# Range: 1 ~ 1000
+		durability = 37
+
+	#Bulwark armour (level 3)
+	[bulwark.level3]
+		#Armour points of the boots.
+		# Default: 3
+		# Range: 0 ~ 30
+		boots = 3
+		#Armour points of the leggings.
+		# Default: 8
+		# Range: 0 ~ 30
+		leggings = 8
+		#Armour points of the chestplate.
+		# Default: 10
+		# Range: 0 ~ 30
+		chestplate = 10
+		#Armour points of the helmet.
+		# Default: 3
+		# Range: 0 ~ 30
+		helmet = 3
+		#Armour toughness of each piece (vanilla: diamond 2, netherite 3).
+		# Default: 4.0
+		# Range: 0.0 ~ 20.0
+		toughness = 4.0
+		#Knockback resistance of each piece, 0-1 (vanilla netherite 0.1).
+		# Default: 0.15
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.15
+		#Durability multiplier (vanilla: diamond 33, netherite 37).
+		# Default: 42
+		# Range: 1 ~ 1000
+		durability = 42
+
+	#Bulwark armour (level 4)
+	[bulwark.level4]
+		#Armour points of the boots.
+		# Default: 4
+		# Range: 0 ~ 30
+		boots = 4
+		#Armour points of the leggings.
+		# Default: 10
+		# Range: 0 ~ 30
+		leggings = 10
+		#Armour points of the chestplate.
+		# Default: 12
+		# Range: 0 ~ 30
+		chestplate = 12
+		#Armour points of the helmet.
+		# Default: 4
+		# Range: 0 ~ 30
+		helmet = 4
+		#Armour toughness of each piece (vanilla: diamond 2, netherite 3).
+		# Default: 5.0
+		# Range: 0.0 ~ 20.0
+		toughness = 5.0
+		#Knockback resistance of each piece, 0-1 (vanilla netherite 0.1).
+		# Default: 0.25
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.25
+		#Durability multiplier (vanilla: diamond 33, netherite 37).
+		# Default: 60
+		# Range: 1 ~ 1000
+		durability = 60
+
+#Hexsteel armour (no runes)
+[hexsteelArmour]
+	#Armour points of the boots.
+	# Default: 3
+	# Range: 0 ~ 30
+	boots = 3
+	#Armour points of the leggings.
+	# Default: 6
+	# Range: 0 ~ 30
+	leggings = 6
+	#Armour points of the chestplate.
+	# Default: 8
+	# Range: 0 ~ 30
+	chestplate = 8
+	#Armour points of the helmet.
+	# Default: 3
+	# Range: 0 ~ 30
+	helmet = 3
+	#Armour toughness of each piece (vanilla: diamond 2, netherite 3).
+	# Default: 2.5
+	# Range: 0.0 ~ 20.0
+	toughness = 2.5
+	#Knockback resistance of each piece, 0-1 (vanilla netherite 0.1).
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	knockbackResistance = 0.0
+	#Durability multiplier (vanilla: diamond 33, netherite 37).
+	# Default: 35
+	# Range: 1 ~ 1000
+	durability = 35
+
+#Chemtech gear and its tank
+[chemtech]
+	#With an empty tank every stat of chemtech tools and armour is divided by this.
+	# Default: 8.0
+	# Range: 1.0 ~ 100.0
+	emptyDivisor = 8.0
+	#Vials of fuel a Chem Tank holds.
+	# Default: 64
+	# Range: 1 ~ 1024
+	tankVials = 64
+	#Actions one vial pays for: a block broken, a hit dealt or a hit taken by chemtech gear.
+	# Default: 160
+	# Range: 1 ~ 100000
+	actionsPerVial = 160

@@ -1,0 +1,519 @@
+#The Prosector itself
+[prosector]
+	#Max health. The game caps every creature at 1024.
+	# Default: 1000.0
+	# Range: 1.0 ~ 1024.0
+	health = 1000.0
+	#Armour points.
+	# Default: 14.0
+	# Range: 0.0 ~ 30.0
+	armour = 14.0
+	#How much tougher it is per player in the fight beyond the first, as a share (0.35 = hits count for 1/1.35). Max health cannot grow past the game's cap, so this divides the hits instead.
+	# Default: 0.35
+	# Range: 0.0 ~ 10.0
+	healthPerExtraPlayer = 0.35
+	#Share of its hits' damage added on top of what armour leaves, going through armour and enchantments.
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	pierce = 0.3
+	#Fewest ticks between one attack's end and the next choice.
+	# Default: 6
+	# Range: 0 ~ 400
+	gapMin = 6
+	#Most ticks between one attack's end and the next choice.
+	# Default: 24
+	# Range: 0 ~ 400
+	gapMax = 24
+	#Other moves after which Excision is forced, so its opening always comes.
+	# Default: 4
+	# Range: 1 ~ 50
+	excisionPity = 4
+	#Blocks over the ground under it from which a target counts as standing too high: Excision's weight is multiplied.
+	# Default: 5.0
+	# Range: 1.0 ~ 16.0
+	heightAnswer = 5.0
+	#Ticks it reels when a raised shield snags the Retractor's hooks.
+	# Default: 30
+	# Range: 1 ~ 400
+	reelTicks = 30
+	#Ticks the Probe's beam lags behind its target.
+	# Default: 8
+	# Range: 0 ~ 40
+	probeLag = 8
+	#Ticks between two burns of the Probe's beam.
+	# Default: 10
+	# Range: 1 ~ 200
+	probeBurnTicks = 10
+	#Blocks it keeps from its target between moves.
+	# Default: 9.0
+	# Range: 0.0 ~ 15.0
+	keepAway = 9.0
+	#Blocks over the ground it hangs at between moves.
+	# Default: 4.0
+	# Range: 0.0 ~ 11.0
+	hoverHeight = 4.0
+
+#What stands between a hit and its health, in this order
+[gate]
+	#Damage factor of a kind while its Specimen lives.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	writtenFactor = 0.15
+	#Damage factor from anything during Forgetting.
+	# Default: 1.5
+	# Range: 1.0 ~ 10.0
+	forgettingFactor = 1.5
+	#Damage factor while a phase turn is queued, so one combo cannot run past it.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	pendingTurnFactor = 0.5
+	#Most damage one hit can do.
+	# Default: 20.0
+	# Range: 0.1 ~ 100000.0
+	hitCap = 20.0
+	#Damage per second the bucket lets through. Forgetting's factor widens it too, or the window would pay nothing.
+	# Default: 12.0
+	# Range: 0.1 ~ 100000.0
+	damagePerSecond = 12.0
+
+#Study: what it learns from being hurt
+[study]
+	#Share of its max health one kind must deal to be written down.
+	# Default: 0.06
+	# Range: 0.001 ~ 1.0
+	share = 0.06
+	#Kinds written down at once in phase 1.
+	# Default: 2
+	# Range: 0 ~ 4
+	maxWrittenPhase1 = 2
+	#Kinds written down at once in phase 2.
+	# Default: 3
+	# Range: 0 ~ 4
+	maxWrittenPhase2 = 3
+	#Kinds written down at once in phase 3.
+	# Default: 4
+	# Range: 0 ~ 4
+	maxWrittenPhase3 = 4
+	#Health of a Specimen.
+	# Default: 50.0
+	# Range: 1.0 ~ 10000.0
+	specimenHealth = 50.0
+	#Health a second each living Specimen gives it back, never past the last milestone.
+	# Default: 2.0
+	# Range: 0.0 ~ 1000.0
+	specimenHeal = 2.0
+	#Ticks of Forgetting after a Specimen breaks.
+	# Default: 80
+	# Range: 1 ~ 2000
+	forgettingTicks = 80
+
+#Phases
+[phases]
+	#Share of health at which Dissection turns.
+	# Default: 0.66
+	# Range: 0.01 ~ 0.99
+	dissectionAt = 0.66
+	#Share of health at which Proof turns.
+	# Default: 0.33
+	# Range: 0.01 ~ 0.99
+	proofAt = 0.33
+	#Length of the turn into Dissection.
+	# Default: 80
+	# Range: 1 ~ 2000
+	dissectionTurnTicks = 80
+	#Length of the turn into Proof.
+	# Default: 120
+	# Range: 1 ~ 2000
+	proofTurnTicks = 120
+	#Health of the Proof.
+	# Default: 200.0
+	# Range: 1.0 ~ 10000.0
+	proofHealth = 200.0
+	#Damage of the Proof's own blow.
+	# Default: 13.0
+	# Range: 0.0 ~ 1000.0
+	proofDamage = 13.0
+	#Ticks it lies open after the Proof falls.
+	# Default: 140
+	# Range: 1 ~ 2000
+	fallenTicks = 140
+	#All timings in the last stand are multiplied by this.
+	# Default: 0.7
+	# Range: 0.1 ~ 1.0
+	lastStandTempo = 0.7
+	#Length of its death.
+	# Default: 130
+	# Range: 21 ~ 2000
+	deathTicks = 130
+
+#Where it fights: round the spot it was called to, on whatever ground is there
+[fight]
+	#Blocks from the spot it was called to that count as the fight. Hits from further out do nothing. A second Prosector needs twice this.
+	# Default: 40.0
+	# Range: 16.0 ~ 128.0
+	fightRadius = 40.0
+	#Blocks from which a player wakes it after it gave up.
+	# Default: 16.0
+	# Range: 1.0 ~ 64.0
+	wakeRadius = 16.0
+	#Ticks with nobody in the fight before it gives up, keeping the last milestone.
+	# Default: 600
+	# Range: 20 ~ 72000
+	emptyTicks = 600
+	#Ticks a cell cut by Section stays open.
+	# Default: 240
+	# Range: 1 ~ 2000
+	cellReturnTicks = 240
+	#Damage of stepping on an open cell.
+	# Default: 6.0
+	# Range: 0.0 ~ 1000.0
+	cellDamage = 6.0
+	#Ticks from a Seer's Eye touching the ground to it being out.
+	# Default: 100
+	# Range: 6 ~ 1200
+	summonTicks = 100
+
+#Reward
+[reward]
+	#Experience of the first kill in a world.
+	# Default: 1500
+	# Range: 0 ~ 100000
+	firstKillXp = 1500
+	#Experience of every later kill.
+	# Default: 300
+	# Range: 0 ~ 100000
+	repeatKillXp = 300
+	#Fewest rune scrolls it drops.
+	# Default: 2
+	# Range: 0 ~ 27
+	minScrolls = 2
+	#Most rune scrolls it drops.
+	# Default: 3
+	# Range: 0 ~ 27
+	maxScrolls = 3
+	#Stars of those scrolls.
+	# Default: 3
+	# Range: 1 ~ 3
+	scrollStars = 3
+	#Chance a kill leaves a scroll of the rune Anatomy.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	anatomyChance = 0.15
+
+#Attack table: startup, active, recovery and cooldown in ticks, reach in blocks, pick weight, first phase, damage, size (width, radius or pull speed), lock (ticks before the blow it stops following)
+[attacks]
+
+	[attacks.incision]
+		# Default: 25
+		# Range: 0 ~ 2000
+		startup = 25
+		# Default: 2
+		# Range: 0 ~ 2000
+		active = 2
+		# Default: 20
+		# Range: 0 ~ 2000
+		recovery = 20
+		# Default: 30
+		# Range: 0 ~ 72000
+		cooldown = 30
+		# Default: 0.0
+		# Range: 0.0 ~ 256.0
+		minRange = 0.0
+		# Default: 14.0
+		# Range: 0.0 ~ 256.0
+		maxRange = 14.0
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		weight = 1.0
+		# Default: 1
+		# Range: 1 ~ 3
+		minPhase = 1
+		# Default: 20.0
+		# Range: 0.0 ~ 10000.0
+		damage = 20.0
+		# Default: 1.3
+		# Range: 0.0 ~ 64.0
+		size = 1.3
+		# Default: 8
+		# Range: 0 ~ 2000
+		lock = 8
+
+	[attacks.probe]
+		# Default: 22
+		# Range: 0 ~ 2000
+		startup = 22
+		# Default: 70
+		# Range: 0 ~ 2000
+		active = 70
+		# Default: 15
+		# Range: 0 ~ 2000
+		recovery = 15
+		# Default: 120
+		# Range: 0 ~ 72000
+		cooldown = 120
+		# Default: 6.0
+		# Range: 0.0 ~ 256.0
+		minRange = 6.0
+		# Default: 40.0
+		# Range: 0.0 ~ 256.0
+		maxRange = 40.0
+		# Default: 0.8
+		# Range: 0.0 ~ 100.0
+		weight = 0.8
+		# Default: 1
+		# Range: 1 ~ 3
+		minPhase = 1
+		# Default: 5.0
+		# Range: 0.0 ~ 10000.0
+		damage = 5.0
+		# Default: 0.15
+		# Range: 0.0 ~ 64.0
+		size = 0.15
+		# Default: 0
+		# Range: 0 ~ 2000
+		lock = 0
+
+	[attacks.retractor]
+		# Default: 20
+		# Range: 0 ~ 2000
+		startup = 20
+		# Default: 10
+		# Range: 0 ~ 2000
+		active = 10
+		# Default: 15
+		# Range: 0 ~ 2000
+		recovery = 15
+		# Default: 90
+		# Range: 0 ~ 72000
+		cooldown = 90
+		# Default: 6.0
+		# Range: 0.0 ~ 256.0
+		minRange = 6.0
+		# Default: 20.0
+		# Range: 0.0 ~ 256.0
+		maxRange = 20.0
+		# Default: 0.8
+		# Range: 0.0 ~ 100.0
+		weight = 0.8
+		# Default: 1
+		# Range: 1 ~ 3
+		minPhase = 1
+		# Default: 6.0
+		# Range: 0.0 ~ 10000.0
+		damage = 6.0
+		# Default: 1.1
+		# Range: 0.0 ~ 64.0
+		size = 1.1
+		# Default: 0
+		# Range: 0 ~ 2000
+		lock = 0
+
+	[attacks.excision]
+		# Default: 60
+		# Range: 0 ~ 2000
+		startup = 60
+		# Default: 5
+		# Range: 0 ~ 2000
+		active = 5
+		# Default: 70
+		# Range: 0 ~ 2000
+		recovery = 70
+		# Default: 240
+		# Range: 0 ~ 72000
+		cooldown = 240
+		# Default: 0.0
+		# Range: 0.0 ~ 256.0
+		minRange = 0.0
+		# Default: 64.0
+		# Range: 0.0 ~ 256.0
+		maxRange = 64.0
+		# Default: 0.4
+		# Range: 0.0 ~ 100.0
+		weight = 0.4
+		# Default: 1
+		# Range: 1 ~ 3
+		minPhase = 1
+		# Default: 26.0
+		# Range: 0.0 ~ 10000.0
+		damage = 26.0
+		# Default: 3.6
+		# Range: 0.0 ~ 64.0
+		size = 3.6
+		# Default: 20
+		# Range: 0 ~ 2000
+		lock = 20
+
+	[attacks.section]
+		# Default: 30
+		# Range: 0 ~ 2000
+		startup = 30
+		# Default: 12
+		# Range: 0 ~ 2000
+		active = 12
+		# Default: 10
+		# Range: 0 ~ 2000
+		recovery = 10
+		# Default: 180
+		# Range: 0 ~ 72000
+		cooldown = 180
+		# Default: 0.0
+		# Range: 0.0 ~ 256.0
+		minRange = 0.0
+		# Default: 64.0
+		# Range: 0.0 ~ 256.0
+		maxRange = 64.0
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		weight = 1.0
+		# Default: 2
+		# Range: 1 ~ 3
+		minPhase = 2
+		# Default: 12.0
+		# Range: 0.0 ~ 10000.0
+		damage = 12.0
+		# Default: 3.0
+		# Range: 0.0 ~ 64.0
+		size = 3.0
+		# Default: 0
+		# Range: 0 ~ 2000
+		lock = 0
+
+	[attacks.riposte]
+		# Default: 25
+		# Range: 0 ~ 2000
+		startup = 25
+		# Default: 6
+		# Range: 0 ~ 2000
+		active = 6
+		# Default: 18
+		# Range: 0 ~ 2000
+		recovery = 18
+		# Default: 60
+		# Range: 0 ~ 72000
+		cooldown = 60
+		# Default: 0.0
+		# Range: 0.0 ~ 256.0
+		minRange = 0.0
+		# Default: 10.0
+		# Range: 0.0 ~ 256.0
+		maxRange = 10.0
+		# Default: 1.4
+		# Range: 0.0 ~ 100.0
+		weight = 1.4
+		# Default: 1
+		# Range: 1 ~ 3
+		minPhase = 1
+		# Default: 17.0
+		# Range: 0.0 ~ 10000.0
+		damage = 17.0
+		# Default: 8.0
+		# Range: 0.0 ~ 64.0
+		size = 8.0
+		# Default: 15
+		# Range: 0 ~ 2000
+		lock = 15
+
+	[attacks.returnVolley]
+		# Default: 22
+		# Range: 0 ~ 2000
+		startup = 22
+		# Default: 24
+		# Range: 0 ~ 2000
+		active = 24
+		# Default: 15
+		# Range: 0 ~ 2000
+		recovery = 15
+		# Default: 80
+		# Range: 0 ~ 72000
+		cooldown = 80
+		# Default: 6.0
+		# Range: 0.0 ~ 256.0
+		minRange = 6.0
+		# Default: 64.0
+		# Range: 0.0 ~ 256.0
+		maxRange = 64.0
+		# Default: 1.4
+		# Range: 0.0 ~ 100.0
+		weight = 1.4
+		# Default: 1
+		# Range: 1 ~ 3
+		minPhase = 1
+		# Default: 7.0
+		# Range: 0.0 ~ 10000.0
+		damage = 7.0
+		# Default: 0.09
+		# Range: 0.0 ~ 64.0
+		size = 0.09
+		# Default: 0
+		# Range: 0 ~ 2000
+		lock = 0
+
+	[attacks.returnedCharge]
+		# Default: 18
+		# Range: 0 ~ 2000
+		startup = 18
+		# Default: 35
+		# Range: 0 ~ 2000
+		active = 35
+		# Default: 15
+		# Range: 0 ~ 2000
+		recovery = 15
+		# Default: 80
+		# Range: 0 ~ 72000
+		cooldown = 80
+		# Default: 4.0
+		# Range: 0.0 ~ 256.0
+		minRange = 4.0
+		# Default: 64.0
+		# Range: 0.0 ~ 256.0
+		maxRange = 64.0
+		# Default: 1.2
+		# Range: 0.0 ~ 100.0
+		weight = 1.2
+		# Default: 1
+		# Range: 1 ~ 3
+		minPhase = 1
+		# Default: 17.0
+		# Range: 0.0 ~ 10000.0
+		damage = 17.0
+		# Default: 4.0
+		# Range: 0.0 ~ 64.0
+		size = 4.0
+		# Default: 0
+		# Range: 0 ~ 2000
+		lock = 0
+
+	[attacks.invertedCircle]
+		# Default: 35
+		# Range: 0 ~ 2000
+		startup = 35
+		# Default: 8
+		# Range: 0 ~ 2000
+		active = 8
+		# Default: 15
+		# Range: 0 ~ 2000
+		recovery = 15
+		# Default: 80
+		# Range: 0 ~ 72000
+		cooldown = 80
+		# Default: 0.0
+		# Range: 0.0 ~ 256.0
+		minRange = 0.0
+		# Default: 64.0
+		# Range: 0.0 ~ 256.0
+		maxRange = 64.0
+		# Default: 1.4
+		# Range: 0.0 ~ 100.0
+		weight = 1.4
+		# Default: 1
+		# Range: 1 ~ 3
+		minPhase = 1
+		# Default: 14.0
+		# Range: 0.0 ~ 10000.0
+		damage = 14.0
+		# Default: 4.0
+		# Range: 0.0 ~ 64.0
+		size = 4.0
+		# Default: 0
+		# Range: 0 ~ 2000
+		lock = 0
